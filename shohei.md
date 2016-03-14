@@ -1,1 +1,1 @@
-- [ ] テスト
+- [x] Reannotating genbank using G-links
