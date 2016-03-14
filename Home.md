@@ -11,7 +11,7 @@
  - DDBJ submission
 
 ### Nagata
-- Reannotate Prokka outputs
+- Reannotate [Prokka](http://www.vicbioinformatics.com/software.prokka.shtml) outputs
 - Parse sth
 
 -----
