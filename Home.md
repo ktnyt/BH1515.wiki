@@ -32,3 +32,6 @@
 - http://d.hatena.ne.jp/hornistyf/20130216/1360991017
 - http://d.hatena.ne.jp/Masarakki/20151005/p1
 - http://www.okayama-u.ac.jp/tp/release/release_id330.html
+
+### 金沢食事処
+金沢初のアイリッシュパブ http://www.londonya-bar.com/ilish.htm
