@@ -1,1 +1,1 @@
-- [x] Reannotating genbank using G-links
+- [x] Reannotating genbank file using G-links
