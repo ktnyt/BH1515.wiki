@@ -6,3 +6,7 @@
 - Make introdcution generation algorithm
 
 ### Suzuki
+
+### Nagata
+- Modify the output data
+- BLAST (?!)
