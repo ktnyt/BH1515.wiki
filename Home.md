@@ -11,8 +11,8 @@
  - DDBJ submission
 
 ### Nagata
-- Modify the output data
-- BLAST (?!)
+- Reannotate Prokka outputs
+- Parse sth
 
 -----
 
