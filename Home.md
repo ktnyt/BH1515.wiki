@@ -28,3 +28,7 @@
  - 大腸菌thrL遺伝子 http://rest.g-language.org/ecoli/thrL 
  - 大腸菌thrL遺伝子の情報をG-Linksで取得 http://link.g-language.org/NP_414542.1
 
+### Genome Announcementsに言及した日本語のページ
+- http://d.hatena.ne.jp/hornistyf/20130216/1360991017
+- http://d.hatena.ne.jp/Masarakki/20151005/p1
+- http://www.okayama-u.ac.jp/tp/release/release_id330.html
