@@ -21,6 +21,9 @@
  - 大腸菌thrL遺伝子 http://rest.g-language.org/ecoli/thrL 
  - 大腸菌thrL遺伝子の情報をG-Linksで取得 http://link.g-language.org/NP_414542.1
 
-### 参考文献
-- rest.gチュートリアル日本語 http://www.g-language.org/wiki/restgenomeanalysisjapanese
+- [Qualifier key の定義 | DDBJ](http://www.ddbj.nig.ac.jp/sub/ref6-j.html)
+ - http://www.ddbj.nig.ac.jp/sub/ref6-j.html#inference
+ - http://www.ddbj.nig.ac.jp/sub/ref6-j.html#db_xref
+  - データベースリスト http://www.ddbj.nig.ac.jp/sub/db_xref-e.html
 
+- rest.gチュートリアル日本語 http://www.g-language.org/wiki/restgenomeanalysisjapanese
