@@ -2,5 +2,5 @@
 - [x] Reannotate genbank file using G-links
 
 ### Collecting information of the species
-- [ ] Get info from microbiome wiki
-- [ ] Get related research papers from NCBI Genome List
+- [x] Get info from microbiome wiki
+- [x] Get related research papers from NCBI Genome List
