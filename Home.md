@@ -6,9 +6,7 @@
 - Make introdcution generation algorithm
 
 ### Suzuki
-- Make [Pipelines](https://github.com/haruosuz/genomea) for 
- - Genome Annotation using [Prokka](http://www.vicbioinformatics.com/software.prokka.shtml)
- - DDBJ submission
+- Make [Pipelines](https://github.com/haruosuz/genomea) for Genome Announcements formatted manuscript and cover letter
 
 ### Nagata
 - Reannotate [Prokka](http://www.vicbioinformatics.com/software.prokka.shtml) outputs
@@ -33,5 +31,6 @@
 - http://d.hatena.ne.jp/Masarakki/20151005/p1
 - http://www.okayama-u.ac.jp/tp/release/release_id330.html
 
-### 金沢食事処
-金沢初のアイリッシュパブ http://www.londonya-bar.com/ilish.htm
+### いろいろ
+- BH15.15向け金沢案内 https://gist.github.com/tonets/0d3dfeeab3d8b094c2fd
+ - 金沢初のアイリッシュパブ http://www.londonya-bar.com/ilish.htm
